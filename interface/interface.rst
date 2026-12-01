@@ -377,6 +377,9 @@ IHS Summary
 .. note::
 	The IHS details will be blank for features added since the conversion from IHS, or if the 'When To Clear IHS Codes After Update' option is set to clear when certain attribute updates are applied (see :ref:`options_app_updates`).
 
+.. note::
+	The IHS-related database tables are optional. If any are absent, the IHS tab will be hidden.
+
 .. raw:: latex
 
 	\newpage
@@ -814,6 +817,9 @@ Delete Potential Priority Habitats
 
 Delete Existing IHS Codes
 	Whether any existing IHS habitat and multiplex (matrix, formation, management and complex) codes should be deleted following a bulk update.
+
+	.. note::
+		The IHS-related database tables are optional. If any are absent, this field will be disabled and no IHS codes will be deleted.
 
 Delete Existing Secondary Codes
 	Whether any existing secondary habitat codes should be deleted following a bulk update.

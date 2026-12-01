@@ -11,6 +11,15 @@ Appendix
 Change Log
 ==========
 
+**1.2.3**
+(30th November 2026)
+
+Improvements to database support and bug fixes.
+
+    * **New:** Added support for encryption of PostgreSQL database user credentials
+    * **Changed:** The IHS-related database tables are now optional. If any are absent, the relevant tool fields will be disabled
+    * **Fixed:** Fixed issues with PostgreSQL database support identified during testing
+
 **1.2.2**
 (23rd November 2026)
 

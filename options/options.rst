@@ -200,6 +200,9 @@ When To Clear IHS Codes After Update
 	* **Clear on change in primary or secondary codes only** - Clear any existing IHS habitat and multiplex codes following a change to **either** the primary or secondary habitat codes.
 	* **Clear on any change** - Clear any existing IHS habitat and multiplex codes following **any** change in an attribute update.
 
+	.. note::
+		The IHS-related database tables are optional. If any are absent, this field will be disabled no IHS codes will be cleared.
+
 Reset Pending OSMM Update Status On Manual Update
 	Allows the user to choose if the status of any pending OSMM Updates for the current INCID should be reset to 'Ignored' when an **attribute update** is applied.
 
@@ -243,6 +246,9 @@ Delete Potential Priority Habitats
 
 Delete Existing IHS Codes
 	The default option for whether existing IHS habitat and multiplex (matrix, formation, management and complex) codes should be deleted following a change to the habitat during a bulk update. If checked, any existing multiplex codes will be deleted, otherwise they will be retained.
+
+	.. note::
+		The IHS-related database tables are optional. If any are absent, this field will be disabled and no IHS codes will be deleted.
 
 Delete Existing Secondary Codes
 	The default option for whether existing secondary codes should be deleted following a change to the primary habitat during a bulk update. If checked, any existing secondary codes will be deleted, otherwise they will be retained and may not be compatible with the new primary habitat (see :ref:`options_user_updates` for more details).
@@ -349,6 +355,9 @@ Show Group Headers
 
 Show IHS Tab
 	Allows the user to choose if the IHS tab will be shown or hidden in the dockpane.
+
+	.. note::
+		The IHS-related database tables are optional. If any are absent, this field will be disabled and the IHS tab will be hidden.
 
 Show Source Habitat
 	Allows the user to choose if the Source Habitat group, containing the Habitat Class and Habitat Type lists, will be shown or hidden in the dockpane. The group can be hidden if the source habitat data is in the same classification system as the target, so primary and secondary habitats are being entered directly without any need to assist the user with translating from other classifications.

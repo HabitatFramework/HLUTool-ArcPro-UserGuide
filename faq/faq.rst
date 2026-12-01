@@ -73,6 +73,18 @@ This is a list of Frequently Asked Questions about the HLU Tool. Feel free to su
 
 	Any number of users can use the tool for read-only access if they have the add-in installed. Multiple users can also use the tool in edit mode but only within the limits of the database system and ArcGIS Pro used by the tool. The HLU layers and database would also have to be configured to support multiple concurrent users.
 
+**Which backend databases are supported?**
+
+	The tool supports the following relational database systems:
+
+	* Microsoft SQL Server 2017 or later
+	* PostgreSQL 12 or later
+	* Oracle DB 12c R2 or later
+	* Any ODBC-compatible relational database
+
+	.. note::
+		Only **SQL Server** and **PostgreSQL** have been tested. Other database systems should work but have not been tested.
+
 **Does the tool work with QGIS or MapInfo?**
 
 	This edition of the tool supports ArcGIS Pro only. An older edition of the tool supporting MapInfo (and ArcGIS Desktop) is available at `github.com/HabitatFramework/HLUTool <https://github.com/HabitatFramework/HLUTool>`_ but it does not support UKHab. If funding was available the tool could be adapted to support UKHab in MapInfo and to fully support QGIS.
