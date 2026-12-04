@@ -8,15 +8,17 @@ Introduction
 Background
 ==========
 
-Since the introduction of the Integrated Habitat System (IHS) and the adoption of the habitat data standards introduced from the South-West pilot project there are now over 50 attributes for every recorded habitat feature (point, line or polygon). These attributes relate to each feature's IHS classification, source information, priority habitats, quality, modification history, etc. Furthermore, as valid values for many of these attributes are limited to specific options, and many are inter-related and dependent upon other values, maintaining habitat data has become complex and time-consuming. And if users only have native GIS application functionality to support them (i.e. a GIS layer with a standard attribute table) the likelihood of errors and inconsistencies being introduced is high.
+The Habitat and Land Use (HLU) Tool originally used the Integrated Habitat System (IHS) to classify habitats, following the habitat data standards adopted through the South-West pilot project. The ArcGIS Pro add-in now supports both IHS and the UK Habitat Classification (UKHab).
+
+Each recorded habitat feature (point, line or polygon) can have more than 50 associated attributes. These describe its habitat classification, the sources of evidence, any priority habitat designations, data quality and editing history. Many attributes have a defined set of valid values, and the choice of one value can affect which others are appropriate. Managing these relationships in a standard GIS attribute table is time-consuming and increases the risk of inconsistent records.
 
 The subsequent incorporation of the Ordnance Survey MasterMap boundaries and TOIDs into existing habitat datasets brought improved positional accuracy to the data, and in many cases also provided additional habitat and land-use source information. However, new datasets have significantly increased in volume with some county-wide datasets now containing over 2 million habitat features, with each feature having over 50 attributes. As a result the attributes and evidence-base required for habitat and land use information has grown so much in recent years that it is no longer practical to store or maintain the data in a standard GIS layer.
 
-One of the key requirements for the tool was the ability to use multiple database environments, so it was designed to be compatible with multiple relational databases including SQL Server and MS Access. In principle other database systems such as PostgreSQL and Oracle can be supported but these have not been tested. The tool needed to provide a user interface between the spatial data held in GIS and the attribute data held in a relational database, maintaining changes to both the attributes and the spatial data. It also had to provide an audit trail to indicate when data was last edited, why and by whom.
+One of the key requirements for the tool was the ability to use multiple database environments, so it was designed to be compatible with multiple relational databases including SQL Server and PostgreSQL. In principle Oracle is supported but this has not been tested. The tool needed to provide a user interface between the spatial data held in GIS and the attribute data held in a relational database, maintaining changes to both the attributes and the spatial data. It also had to provide an audit trail to indicate when data was last edited, why and by whom.
 
 In 2009 exeGesIS Ltd was engaged to develop a new GIS-based tool to manage habitat and land use data. It was based on an ArcMap VB prototype developed by Andy Foy at HBIC and built around an OS MasterMap framework and attributes. Funding was provided by the Local Record Centres (LRCs) in the South East of England in partnership with Natural England. The first version of the tool was released in March 2011.
 
-Since 2013 the tool has been supported and maintained by Andy Foy Consulting, and in 2014, 2019 and 2024 it went through phases of major redevelopment. As at 2026 there are two editions of the tool: a standalone application supporting both ArcMap Desktop and MapInfo and data defined in IHS, and a new ArcGIS Pro add-in edition built natively for ArcGIS Pro 3.x and supporting data both in IHS and UKHab. This user guide covers the ArcGIS Pro add-in edition.
+Andy Foy Consulting has supported and maintained the tool since 2013, with major phases of redevelopment in 2014, 2019 and 2024. As of 2026, two editions are available. The original standalone application supports IHS data in ArcMap Desktop and MapInfo. The ArcGIS Pro add-in supports both IHS and UKHab data and runs natively in ArcGIS Pro 3.x. This guide covers the ArcGIS Pro add-in.
 
 .. raw:: latex
 
@@ -87,7 +89,7 @@ Benefits of the HLU Tool
 
 The tool provides a user-friendly and efficient interface enabling users to search, display and update the complex set of habitat and land use attributes held in the relational database whilst the spatial features are displayed in ArcGIS Pro. It provides a number of direct benefits and indirect benefits, including:
 
-1. Ensuring that all attributes selected by users are valid and compatible (e.g. IHS complex codes are relevant for the selected habitat code).
+1. Helping users record consistent habitat data by checking that related attribute values are valid for the selected habitat code and classification.
 2. Maintaining a brief but comprehensive history of all changes made to every habitat feature.
 3. Enabling management queries and statistics to be produced for a range of purposes using the relational database (e.g. the extent and reason for all priority habitat gains/losses in the last financial year).
 4. Storing the data in a relational structure to reduce GIS data volumes and provide access efficiencies and flexibility.
